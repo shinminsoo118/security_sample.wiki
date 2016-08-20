@@ -52,3 +52,8 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 }
 
 ```
+
+######.formLogin은 더이상 사용하지 않기 때문에 제외.
+###### ./user/login 경로를 누구나 접근 가능하도록 설정했습니다.
+###### .authenticationManagerBean 메소드의 경우에는 SpringSecurity에서 사용되는 인증객체를 Bean으로 등록할 때 사용합니다.@Bean
+을 붙여서 Bean으로 등록해줍니다.
